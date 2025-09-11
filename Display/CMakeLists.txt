@@ -1,3 +1,3 @@
-idf_component_register(SRCS "display.c"
+idf_component_register(SRCS "Display/display.c"
                        INCLUDE_DIRS "."
                        REQUIRES "log")
